@@ -1,0 +1,10 @@
+displayName: Route user agent
+summary: Responds with content based on user agent
+type: middleware
+import: github.com/lagerstrom235/route-user-agent
+testData:
+  userAgentRoutes:
+    - regex: "(?i)^curl"
+      file: "/etc/traefik/static/rua-curl.txt"
+    - regex: "(?i)chrome"
+      file: "/etc/traefik/static/rua-chrome.txt"
